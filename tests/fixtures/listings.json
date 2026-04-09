@@ -1,0 +1,38 @@
+{
+  "good": [
+    {
+      "title": "LEGO 10307 Tour Eiffel neuf scellé",
+      "description": "Boîte complète avec notice, new sealed.",
+      "recent_sales_count": 82
+    },
+    {
+      "title": "LEGO Icons 10280 bouquet de fleurs complet",
+      "description": "Set complet with instructions et carton propre",
+      "recent_sales_count": 45
+    }
+  ],
+  "ambiguous": [
+    {
+      "title": "Lego type lego 71785 complet ?",
+      "description": "Semble complet mais vendu en l'état, à vérifier",
+      "recent_sales_count": 6
+    },
+    {
+      "title": "Star Wars Faucon Millenium UCS",
+      "description": "Je pense que c'est le grand modèle complet with instructions",
+      "recent_sales_count": 12
+    }
+  ],
+  "bad": [
+    {
+      "title": "Gros lot vrac LEGO pour pièces",
+      "description": "Incomplet, il manque des pièces, vendu en l'état",
+      "recent_sales_count": 0
+    },
+    {
+      "title": "Compatible type lego moc dragon",
+      "description": "MOC custom pour pièces",
+      "recent_sales_count": 1
+    }
+  ]
+}
